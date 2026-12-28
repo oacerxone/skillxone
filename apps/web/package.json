@@ -17,7 +17,7 @@
     "@skillxone/shared": "workspace:*",
     "@skillxone/ui": "workspace:*",
     "geist": "^1.9.2",
-    "hast-util-to-html": "^9.0.6",
+    "hast-util-to-html": "^9.0.7",
     "hast-util-to-jsx-runtime": "^2.3.7",
     "next": "^16.4.6",
     "react": "^19.3.1",
