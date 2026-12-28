@@ -12,7 +12,7 @@
   "dependencies": {
     "@skillxone/shared": "workspace:*",
     "better-sqlite3": "^13.2.0",
-    "kysely": "^0.29.9",
+    "kysely": "^0.29.10",
     "pg": "^8.23.1"
   },
   "devDependencies": {
